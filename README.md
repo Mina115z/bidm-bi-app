@@ -15,14 +15,13 @@
 
 ---
 
-## 📸 Screenshots
+## 📸 Screenshot
 
 > Add 2–3 screenshots of the running dashboard here before submitting, e.g.:
 >
-> `![KPI overview](screenshot/01_overview.png)`
-> `![Trend tab](screenshot/02_trend.png)`
-> `![Drilldown tab](screenshot/03_drilldown.png)`
-
+![KPI overview](screenshot/01_overview.png)
+![Trend tab](screenshot/02_trend.png)
+![Drilldown tab](screenshot/03_drilldown.png)
 ---
 
 ## 📋 What This App Does
