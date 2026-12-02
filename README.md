@@ -11,7 +11,7 @@
 
 > After deploying (see [Deployment](#-deployment) below), replace this line with your live URL:
 >
-> **Live demo:** `https://<your-app-name>.streamlit.app`
+**Live demo:** https://bidm-bi-app-bwgssmch8b69jr4auaxws8.streamlit.app/
 
 ---
 
@@ -19,9 +19,9 @@
 
 > Add 2–3 screenshots of the running dashboard here before submitting, e.g.:
 >
-> `![KPI overview](screenshots/01_overview.png)`
-> `![Trend tab](screenshots/02_trend.png)`
-> `![Drilldown tab](screenshots/03_drilldown.png)`
+> `![KPI overview](screenshot/01_overview.png)`
+> `![Trend tab](screenshot/02_trend.png)`
+> `![Drilldown tab](screenshot/03_drilldown.png)`
 
 ---
 
